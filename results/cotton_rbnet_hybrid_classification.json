@@ -1,0 +1,63 @@
+{
+  "Aphids": {
+    "precision": 0.9166666666666666,
+    "recall": 0.9777777777777777,
+    "f1-score": 0.946236559139785,
+    "support": 90.0
+  },
+  "Army worm": {
+    "precision": 0.9555555555555556,
+    "recall": 0.9555555555555556,
+    "f1-score": 0.9555555555555556,
+    "support": 90.0
+  },
+  "Bacterial Blight": {
+    "precision": 0.9743589743589743,
+    "recall": 0.9620253164556962,
+    "f1-score": 0.9681528662420382,
+    "support": 158.0
+  },
+  "Powdery Mildew": {
+    "precision": 0.9887640449438202,
+    "recall": 0.9777777777777777,
+    "f1-score": 0.9832402234636872,
+    "support": 90.0
+  },
+  "Target spot": {
+    "precision": 0.9767441860465116,
+    "recall": 0.9230769230769231,
+    "f1-score": 0.9491525423728814,
+    "support": 91.0
+  },
+  "curl_virus": {
+    "precision": 1.0,
+    "recall": 0.90625,
+    "f1-score": 0.9508196721311475,
+    "support": 64.0
+  },
+  "fussarium_wilt": {
+    "precision": 0.9014084507042254,
+    "recall": 1.0,
+    "f1-score": 0.9481481481481481,
+    "support": 64.0
+  },
+  "healthy": {
+    "precision": 0.9551282051282052,
+    "recall": 0.9612903225806452,
+    "f1-score": 0.9581993569131833,
+    "support": 155.0
+  },
+  "accuracy": 0.9588528678304239,
+  "macro avg": {
+    "precision": 0.9585782604254949,
+    "recall": 0.957969209153047,
+    "f1-score": 0.9574381154958033,
+    "support": 802.0
+  },
+  "weighted avg": {
+    "precision": 0.960169844842689,
+    "recall": 0.9588528678304239,
+    "f1-score": 0.9589136976008792,
+    "support": 802.0
+  }
+}

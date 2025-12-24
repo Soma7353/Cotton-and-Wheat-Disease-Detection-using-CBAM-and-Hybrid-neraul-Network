@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "C:\Users\somas\AppData\Local\Programs\Python\Python39\lib\runpy.py", line 197, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "C:\Users\somas\AppData\Local\Programs\Python\Python39\lib\runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "C:\Users\somas\Desktop\crop-leaf-disease\training\train.py", line 257, in <module>
+    main()
+  File "C:\Users\somas\Desktop\crop-leaf-disease\training\train.py", line 82, in main
+    print(f"\n\U0001f680 Device: {device}")
+  File "C:\Users\somas\AppData\Local\Programs\Python\Python39\lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 2: character maps to <undefined>
+^C

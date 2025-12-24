@@ -1,0 +1,45 @@
+{
+  "Brown_rust": {
+    "precision": 0.9939024390243902,
+    "recall": 0.9588235294117647,
+    "f1-score": 0.9760479041916168,
+    "support": 170.0
+  },
+  "Healthy": {
+    "precision": 0.9655172413793104,
+    "recall": 0.9911504424778761,
+    "f1-score": 0.9781659388646289,
+    "support": 226.0
+  },
+  "Yellow_rust": {
+    "precision": 0.9829545454545454,
+    "recall": 0.9942528735632183,
+    "f1-score": 0.9885714285714285,
+    "support": 174.0
+  },
+  "septoria": {
+    "precision": 1.0,
+    "recall": 0.9375,
+    "f1-score": 0.967741935483871,
+    "support": 16.0
+  },
+  "stripe_rust": {
+    "precision": 0.9032258064516129,
+    "recall": 0.875,
+    "f1-score": 0.8888888888888888,
+    "support": 32.0
+  },
+  "accuracy": 0.9757281553398058,
+  "macro avg": {
+    "precision": 0.9691200064619718,
+    "recall": 0.9513453690905719,
+    "f1-score": 0.9598832192000868,
+    "support": 618.0
+  },
+  "weighted avg": {
+    "precision": 0.9759023105200858,
+    "recall": 0.9757281553398058,
+    "f1-score": 0.9756203719734562,
+    "support": 618.0
+  }
+}

@@ -1,0 +1,19 @@
+# Keep the folder but ignore all images inside
+dataset/*
+!dataset/.gitkeep
+
+# Ignore common image types inside dataset
+dataset/**/*.jpg
+dataset/**/*.jpeg
+dataset/**/*.png
+dataset/**/*.bmp
+dataset/**/*.gif
+
+# Ignore all PyTorch model files
+*.pth
+*.pt
+*.h5
+
+# Optional: ignore other ML artifacts
+runs/
+logs/
